@@ -43,7 +43,7 @@ function VivaGenerator() {
 
     try {
       const response = await fetch(
-        'http://localhost:5000/api/generate-viva',
+        'https://codeverse-cbqt.vercel.app/api/generate-viva',
         {
           method: 'POST',
           headers: {

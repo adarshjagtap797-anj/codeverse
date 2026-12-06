@@ -27,7 +27,7 @@ export default function InterviewPrep() {
 
     try {
       const response = await fetch(
-        'http://localhost:5000/api/interview-prep',
+        'https://codeverse-cbqt.vercel.app/api/interview-prep',
         {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },

@@ -31,7 +31,7 @@ export default function ResumeBuilder() {
 
     try {
       const response = await fetch(
-        'http://localhost:5000/api/generate-resume',
+        'https://codeverse-cbqt.vercel.app/api/generate-resume',
         {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },

@@ -34,7 +34,7 @@ export default function CodeOptimizer() {
 
     try {
       const response = await fetch(
-        'http://localhost:5000/api/optimize-code',
+        'https://codeverse-cbqt.vercel.app/api/optimize-code',
         {
           method: 'POST',
           headers: {

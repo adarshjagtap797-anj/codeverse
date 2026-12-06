@@ -26,7 +26,7 @@ export default function ProjectGenerator() {
 
     try {
       const response = await fetch(
-        'http://localhost:5000/api/generate-project',
+        'https://codeverse-cbqt.vercel.app/api/generate-project',
         {
           method: 'POST',
           headers: {
