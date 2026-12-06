@@ -1,75 +1,125 @@
-# React + TypeScript + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 🚀 CodeVerse – AI Powered Coding Platform
 
-Currently, two official plugins are available:
+CodeVerse is an AI-powered coding learning platform designed to help students learn programming, practice coding, prepare for interviews, and improve their development skills.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🌐 Live Demo
 
-## React Compiler
+https://codeverse-hazel-one.vercel.app
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+- AI Viva Question Generator
+- AI Code Explainer
+- AI Bug Detector
+- AI Code Optimizer
+- AI Project Generator
+- AI Coding Chatbot
+- AI Resume Builder
+- AI Interview Preparation
+- Online Code Editor
+- Coding Quiz
+- Learn Programming
+- Progress Tracker
+- Leaderboard
+- User Settings
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🛠️ Tech Stack
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+**Frontend**
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Lucide React
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+**Backend**
+- Node.js
+- Express.js
+- Google Gemini API
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+**Deployment**
+- Vercel
+- GitHub
 
+## 📂 Project Structure
+
+```text
+codeverse/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── App.tsx
+│   ├── CodingQuiz.tsx
+│   ├── CodeEditor.tsx
+│   ├── VivaGenerator.tsx
+│   ├── CodeExplainer.tsx
+│   ├── BugDetector.tsx
+│   ├── CodeOptimizer.tsx
+│   ├── ProjectGenerator.tsx
+│   ├── CodingChatbot.tsx
+│   ├── ResumeBuilder.tsx
+│   └── InterviewPrep.tsx
+├── server/
+│   └── server.js
+├── package.json
+└── README.md
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+## ⚙️ Installation
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### 1. Clone Repository
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+git clone https://github.com/adarshjagtap797-anj/codeverse.git
 ```
+
+### 2. Install Frontend Dependencies
+
+```bash
+cd codeverse
+npm install
+```
+
+### 3. Install Backend Dependencies
+
+```bash
+cd server
+npm install
+```
+
+### 4. Configure Environment Variables
+
+Create `server/.env`:
+
+```env
+GEMINI_API_KEY=your_api_key_here
+PORT=5000
+```
+
+Never upload your API key to GitHub.
+
+### 5. Start Backend
+
+```bash
+npm run dev
+```
+
+### 6. Start Frontend
+
+Open another terminal:
+
+```bash
+cd codeverse
+npm run dev
+```
+
+## 👨‍💻 Developer
+
+**Adarsh Jagtap**
+
+B.Tech – Artificial Intelligence and Data Science
+
+## 📜 License
+
+This project is created for educational and portfolio purposes.
