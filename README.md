@@ -123,3 +123,7 @@ B.Tech – Artificial Intelligence and Data Science
 ## 📜 License
 
 This project is created for educational and portfolio purposes.
+## 📸 Application Preview
+
+### Dashboard
+![CodeVerse Dashboard](screenshots/dashboard.png)
